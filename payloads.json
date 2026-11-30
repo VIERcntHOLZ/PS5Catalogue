@@ -26,6 +26,14 @@
       "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.1.1/lpz_framegen.elf"
     },
     {
+      "id": "quer3q-kraken-mount",
+      "name": "kraken-mount",
+      "description": "Minimalist PS5 game mounter",
+      "filename": "kraken-mount.elf",
+      "version": "0.4.3",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.3/kraken-mount.elf"
+    },
+    {
       "id": "tsuramatsu1-apr-emu-updater",
       "name": "apr-emu-updater",
       "description": "PS5 payload that keeps APR Emu up to date on installed titles, from a web interface on the console.",
