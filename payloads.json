@@ -18,6 +18,14 @@
       "url": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-loader-orbis.elf"
     },
     {
+      "id": "lilpez-lpz-framegen",
+      "name": "LPZ-Framegen",
+      "description": "Frame generation for GTA VI on a jailbroken base PS5: 30 -> 60 FPS with MihawkGen + Guard",
+      "filename": "lpz_framegen.elf",
+      "version": "1.1.1",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.1.1/lpz_framegen.elf"
+    },
+    {
       "id": "tsuramatsu1-apr-emu-updater",
       "name": "apr-emu-updater",
       "description": "PS5 payload that keeps APR Emu up to date on installed titles, from a web interface on the console.",
