@@ -2,6 +2,14 @@
   "name": "Personal Repository",
   "payloads": [
     {
+      "id": "echostretch-kstuff-ng",
+      "name": "kstuff-ng",
+      "description": "",
+      "filename": "kstuff.elf",
+      "version": "1.00",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf"
+    },
+    {
       "id": "tsuramatsu1-apr-emu-updater",
       "name": "apr-emu-updater",
       "description": "PS5 payload that keeps APR Emu up to date on installed titles, from a web interface on the console.",
