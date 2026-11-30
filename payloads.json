@@ -10,6 +10,14 @@
       "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf"
     },
     {
+      "id": "illusionyy-ps-patch-system",
+      "name": "ps-patch-system",
+      "description": "App patching system for PS4/PS5",
+      "filename": "patch-bundle-loader-orbis.elf",
+      "version": "38108724867",
+      "url": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-loader-orbis.elf"
+    },
+    {
       "id": "tsuramatsu1-apr-emu-updater",
       "name": "apr-emu-updater",
       "description": "PS5 payload that keeps APR Emu up to date on installed titles, from a web interface on the console.",
