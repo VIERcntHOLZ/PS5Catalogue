@@ -22,8 +22,8 @@
       "name": "LPZ-Framegen",
       "description": "Frame generation for GTA VI on a jailbroken base PS5: 30 -> 60 FPS with MihawkGen + Guard",
       "filename": "lpz_framegen.elf",
-      "version": "1.1.1",
-      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.1.1/lpz_framegen.elf"
+      "version": "1.2",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.2/lpz_framegen.elf"
     },
     {
       "id": "quer3q-kraken-mount",
@@ -54,8 +54,8 @@
       "name": "VI-Patch",
       "description": "VI patches for PS5",
       "filename": "vi-patch.elf",
-      "version": "1.7.5",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.7.5/vi-patch.elf"
+      "version": "1.8",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.8/vi-patch.elf"
     }
   ]
 }
