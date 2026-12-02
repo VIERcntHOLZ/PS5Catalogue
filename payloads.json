@@ -6,8 +6,9 @@
       "name": "kstuff-ng",
       "description": "",
       "filename": "kstuff.elf",
-      "version": "1.00",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf"
+      "version": "1.02",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
+      "released": "2026-12-02T00:31:12Z"
     },
     {
       "id": "illusionyy-ps-patch-system",
@@ -15,15 +16,17 @@
       "description": "App patching system for PS4/PS5",
       "filename": "patch-bundle-loader-orbis.elf",
       "version": "38108724867",
-      "url": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-loader-orbis.elf"
+      "url": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-loader-orbis.elf",
+      "released": "2026-10-11T03:33:58Z"
     },
     {
       "id": "lilpez-lpz-framegen",
       "name": "LPZ-Framegen",
-      "description": "Frame generation for GTA VI on a jailbroken base PS5: 30 -> 60 FPS with MihawkGen + Guard",
+      "description": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard",
       "filename": "lpz_framegen.elf",
-      "version": "1.2.1",
-      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.2.1/lpz_framegen.elf"
+      "version": "1.3",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3/lpz_framegen.elf",
+      "released": "2026-12-02T04:39:19Z"
     },
     {
       "id": "quer3q-kraken-mount",
@@ -31,15 +34,17 @@
       "description": "Minimalist PS5 game mounter",
       "filename": "kraken-mount.elf",
       "version": "0.4.3",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.3/kraken-mount.elf"
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.3/kraken-mount.elf",
+      "released": "2026-11-29T11:35:52Z"
     },
     {
       "id": "swordpdf-ps5-mvfg",
       "name": "ps5-mvfg",
       "description": "Frame generation injected into PS5 games on a jailbroken PS5 Pro (private research)",
       "filename": "auto-baseps5.elf",
-      "version": "0.5",
-      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.5/auto-baseps5.elf"
+      "version": "0.7",
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.7/auto-baseps5.elf",
+      "released": "2026-12-02T04:57:22Z"
     },
     {
       "id": "tsuramatsu1-apr-emu-updater",
@@ -47,7 +52,8 @@
       "description": "PS5 payload that keeps APR Emu up to date on installed titles, from a web interface on the console.",
       "filename": "apr_emu_updater_v2.0.6.elf",
       "version": "2.0.6",
-      "url": "https://github.com/tsuramatsu1/apr-emu-updater/releases/download/v2.0.6/apr_emu_updater_v2.0.6.elf"
+      "url": "https://github.com/tsuramatsu1/apr-emu-updater/releases/download/v2.0.6/apr_emu_updater_v2.0.6.elf",
+      "released": "2026-08-29T09:54:19Z"
     },
     {
       "id": "x1nons-prefbar",
@@ -55,15 +61,17 @@
       "description": "Standalone PS5 Performance Overlay",
       "filename": "Prefbar_V0.3.1.elf",
       "version": "0.3.1",
-      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf"
+      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf",
+      "released": "2026-11-24T15:02:32Z"
     },
     {
       "id": "zizc3-vi-patch",
       "name": "VI-Patch",
       "description": "VI patches for PS5",
       "filename": "vi-patch.elf",
-      "version": "1.8",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.8/vi-patch.elf"
+      "version": "1.9.1",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.1/vi-patch.elf",
+      "released": "2026-12-02T03:54:41Z"
     }
   ]
 }
