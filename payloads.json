@@ -55,7 +55,7 @@
     {
       "id": "swordpdf-ps5-mvfg",
       "name": "ps5-mvfg",
-      "description": "Frame generation injected into PS5 games on a jailbroken PS5 Pro (private research)",
+      "description": "Frame generation for PS5 games on a jailbroken PS5 or PS5 Pro: 30 → 60 and 40 → 120 fps, with an in-game menu",
       "filename": "auto-baseps5.elf",
       "version": "0.8",
       "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.8/auto-baseps5.elf",
@@ -101,7 +101,7 @@
       "author": "ZiZc3",
       "source": "https://github.com/ZiZc3/VI-Patch",
       "last_update": "2026-12-04",
-      "checksum": "9fb302a38c32588ff5083003ebeb36ad40faf430c384559030e122536cbc7727",
+      "checksum": "58eeca5798b58d480a256283c4814877fc721faddb09ea8dcdd4e72c6778785a",
       "details_url": "https://raw.githubusercontent.com/ZiZc3/VI-Patch/main/README.md"
     }
   ]
