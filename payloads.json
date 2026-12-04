@@ -6,9 +6,12 @@
       "name": "kstuff-ng",
       "description": "",
       "filename": "kstuff.elf",
-      "version": "1.02",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
-      "released": "2026-12-02T00:31:12Z"
+      "version": "1.03",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.03/kstuff.elf",
+      "author": "EchoStretch",
+      "source": "https://github.com/EchoStretch/kstuff-ng",
+      "last_update": "2026-12-03",
+      "checksum": "f14010100ae5eff5c198f28e66cbe93e5f00c6fc3a276036025ea1e414e3c701"
     },
     {
       "id": "illusionyy-ps-patch-system",
@@ -17,16 +20,24 @@
       "filename": "patch-bundle-loader-orbis.elf",
       "version": "38108724867",
       "url": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-loader-orbis.elf",
-      "released": "2026-10-11T03:33:58Z"
+      "author": "illusionyy",
+      "source": "https://github.com/illusionyy/ps-patch-system",
+      "last_update": "2026-10-11",
+      "checksum": "2467743d9cbda07a09647324201c530c6bffaa3b3a456dee0990821aa2eb82ad",
+      "details_url": "https://raw.githubusercontent.com/illusionyy/ps-patch-system/main/.github/README.md"
     },
     {
       "id": "lilpez-lpz-framegen",
       "name": "LPZ-Framegen",
       "description": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!",
       "filename": "lpz_framegen.elf",
-      "version": "1.3.2",
-      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.2/lpz_framegen.elf",
-      "released": "2026-12-03T14:20:45Z"
+      "version": "1.3.3",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.3/lpz_framegen.elf",
+      "author": "Lilpez",
+      "source": "https://github.com/Lilpez/LPZ-Framegen",
+      "last_update": "2026-12-03",
+      "checksum": "5eec7e41b02d955b07a0c2c146a424a6ba47f5770d4c8f8e2ed782cbdfada04b",
+      "details_url": "https://raw.githubusercontent.com/Lilpez/LPZ-Framegen/main/README.md"
     },
     {
       "id": "quer3q-kraken-mount",
@@ -35,7 +46,11 @@
       "filename": "kraken-mount.elf",
       "version": "0.4.4",
       "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.4/kraken-mount.elf",
-      "released": "2026-12-02T15:01:14Z"
+      "author": "quer3q",
+      "source": "https://github.com/quer3q/kraken-mount",
+      "last_update": "2026-12-02",
+      "checksum": "196d13b899063901ddad9fa0b9f571a6db9c363874feceb2bbada1ad7b91e820",
+      "details_url": "https://raw.githubusercontent.com/quer3q/kraken-mount/main/README.md"
     },
     {
       "id": "swordpdf-ps5-mvfg",
@@ -44,7 +59,11 @@
       "filename": "auto-baseps5.elf",
       "version": "0.8",
       "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.8/auto-baseps5.elf",
-      "released": "2026-12-02T16:25:33Z"
+      "author": "Swordpdf",
+      "source": "https://github.com/Swordpdf/ps5-mvfg",
+      "last_update": "2026-12-02",
+      "checksum": "31599d196855e5ce5c8e1bf7ca1edb0b0296d5866d39f899d6e909d1985339d4",
+      "details_url": "https://raw.githubusercontent.com/Swordpdf/ps5-mvfg/main/README.md"
     },
     {
       "id": "tsuramatsu1-apr-emu-updater",
@@ -53,7 +72,11 @@
       "filename": "apr_emu_updater_v2.0.6.elf",
       "version": "2.0.6",
       "url": "https://github.com/tsuramatsu1/apr-emu-updater/releases/download/v2.0.6/apr_emu_updater_v2.0.6.elf",
-      "released": "2026-08-29T09:54:19Z"
+      "author": "tsuramatsu1",
+      "source": "https://github.com/tsuramatsu1/apr-emu-updater",
+      "last_update": "2026-08-29",
+      "checksum": "4f04464283a6a551883e40e36b59134ecad0e38ecbb7ea89cbec3f91a3bd9122",
+      "details_url": "https://raw.githubusercontent.com/tsuramatsu1/apr-emu-updater/main/README.md"
     },
     {
       "id": "x1nons-prefbar",
@@ -62,16 +85,24 @@
       "filename": "Prefbar_V0.3.1.elf",
       "version": "0.3.1",
       "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf",
-      "released": "2026-11-24T15:02:32Z"
+      "author": "X1NONs",
+      "source": "https://github.com/X1NONs/PrefBar",
+      "last_update": "2026-11-24",
+      "checksum": "b876836d4597e28e519ae6bc80df0eeceefde2e8648491c66d4983a779dff134",
+      "details_url": "https://raw.githubusercontent.com/X1NONs/PrefBar/main/README.md"
     },
     {
       "id": "zizc3-vi-patch",
       "name": "VI-Patch",
       "description": "VI patches for PS5",
       "filename": "vi-patch.elf",
-      "version": "1.9.1",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.1/vi-patch.elf",
-      "released": "2026-12-02T03:54:41Z"
+      "version": "1.9.2",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.2/vi-patch.elf",
+      "author": "ZiZc3",
+      "source": "https://github.com/ZiZc3/VI-Patch",
+      "last_update": "2026-12-03",
+      "checksum": "5b03645fd5d0e152eca5b7cb4bb81b2ab3fa55af9f99ce4ed5082aeacc97ad05",
+      "details_url": "https://raw.githubusercontent.com/ZiZc3/VI-Patch/main/README.md"
     }
   ]
 }
