@@ -18,12 +18,12 @@
       "name": "ps-patch-system",
       "description": "App patching system for PS4/PS5",
       "filename": "patch-bundle-loader-orbis.elf",
-      "version": "38108724867",
-      "url": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-loader-orbis.elf",
+      "version": "48007192576",
+      "url": "https://github.com/illusionyy/ps-patch-system/releases/download/48007192576/patch-bundle-loader-orbis.elf",
       "author": "illusionyy",
       "source": "https://github.com/illusionyy/ps-patch-system",
-      "last_update": "2026-10-11",
-      "checksum": "2467743d9cbda07a09647324201c530c6bffaa3b3a456dee0990821aa2eb82ad",
+      "last_update": "2026-12-08",
+      "checksum": "4d1012a8e0f9e73c7e4a2f0713f9c4582015aed1e3b8cdf2e25f3d344ffb5bd3",
       "details_url": "https://raw.githubusercontent.com/illusionyy/ps-patch-system/main/.github/README.md"
     },
     {
@@ -31,12 +31,12 @@
       "name": "LPZ-Framegen",
       "description": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!",
       "filename": "lpz_framegen.elf",
-      "version": "1.3.5",
-      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.5/lpz_framegen.elf",
+      "version": "1.3.6",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.6/lpz_framegen.elf",
       "author": "Lilpez",
       "source": "https://github.com/Lilpez/LPZ-Framegen",
-      "last_update": "2026-12-07",
-      "checksum": "ef7e82cfd308cb46c58ec71bcfb7a8aa98c257392b0a438bc64c92999ccbfcaa",
+      "last_update": "2026-12-08",
+      "checksum": "87f1f738122a23fc37b543da516c816c67ddd1788959be7d8dcc67bf00b6e0fa",
       "details_url": "https://raw.githubusercontent.com/Lilpez/LPZ-Framegen/main/README.md"
     },
     {
