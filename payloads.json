@@ -44,12 +44,12 @@
       "name": "kraken-mount",
       "description": "Minimalist PS5 game mounter",
       "filename": "kraken-mount.elf",
-      "version": "0.4.4",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.4/kraken-mount.elf",
+      "version": "0.4.5",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.5/kraken-mount.elf",
       "author": "quer3q",
       "source": "https://github.com/quer3q/kraken-mount",
-      "last_update": "2026-12-02",
-      "checksum": "196d13b899063901ddad9fa0b9f571a6db9c363874feceb2bbada1ad7b91e820",
+      "last_update": "2026-12-10",
+      "checksum": "aa60afbca183c9f3636a5a381e570af0feab6bb6d371f9acddd1220e8640460f",
       "details_url": "https://raw.githubusercontent.com/quer3q/kraken-mount/main/README.md"
     },
     {
