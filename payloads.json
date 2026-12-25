@@ -45,12 +45,12 @@
       "name": "kraken-mount",
       "description": "Minimalist PS5/PS4 game mounter and Library manager",
       "filename": "kraken-mount.elf",
-      "version": "0.6.2",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.2/kraken-mount.elf",
+      "version": "0.6.3",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.3/kraken-mount.elf",
       "author": "quer3q",
       "source": "https://github.com/quer3q/kraken-mount",
-      "last_update": "2026-12-23",
-      "checksum": "ddad543c9ca071ec084b12cb677dc0f10804bccf965c09330f6bc3b9a203df84",
+      "last_update": "2026-12-25",
+      "checksum": "8c2eb7eeb850a2893e7966996d696d2f6ed1e931a59f4bcee4d769a1efba6778",
       "details_url": "https://raw.githubusercontent.com/quer3q/kraken-mount/main/README.md"
     },
     {
@@ -104,6 +104,19 @@
       "last_update": "2026-12-19",
       "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0",
       "details_url": "https://raw.githubusercontent.com/Swordpdf/ps5-fgng/main/README.md"
+    },
+    {
+      "id": "xxbneutzernamexx-ps5-cleanup",
+      "name": "PS5-Cleanup",
+      "description": "Clean up a jailbroken PS5 like new, no reinstall.",
+      "filename": "ps5cleanup_v1.9.elf",
+      "version": "1.9",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/ps5cleanup_v1.9.elf",
+      "author": "xXBneutzerNameXx",
+      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup",
+      "last_update": "2026-12-23",
+      "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
+      "details_url": "https://raw.githubusercontent.com/xXBneutzerNameXx/PS5-Cleanup/main/README.md"
     }
   ]
 }
