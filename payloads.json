@@ -54,19 +54,6 @@
       "details_url": "https://raw.githubusercontent.com/quer3q/kraken-mount/main/README.md"
     },
     {
-      "id": "swordpdf-ps5-fgng",
-      "name": "ps5-fgng",
-      "description": "FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game's own menu or your phone.",
-      "filename": "ps5-fg-ng-1.0.0-lsfg4.elf",
-      "version": "1.0.0",
-      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0-lsfg4.elf",
-      "author": "Swordpdf",
-      "source": "https://github.com/Swordpdf/ps5-fgng",
-      "last_update": "2026-12-19",
-      "checksum": "14d3dd14358d66d9eb28c3e7163890781738f6af61247ebde5f914cb271929a0",
-      "details_url": "https://raw.githubusercontent.com/Swordpdf/ps5-fgng/main/README.md"
-    },
-    {
       "id": "tsuramatsu1-apr-emu-updater",
       "name": "apr-emu-updater",
       "description": "PS5 payload that keeps APR Emu up to date on installed titles, from a web interface on the console.",
