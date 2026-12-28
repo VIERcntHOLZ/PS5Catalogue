@@ -156,6 +156,19 @@
       "last_update": "2026-12-06",
       "checksum": "eb73a9fa21c6a35dd64bcc231e640bb06e7eb2a1233687849e7861ce20f83aa6",
       "details_url": "https://raw.githubusercontent.com/ZiZc3/VI-Patch/main/README.md"
+    },
+    {
+      "id": "pharaoh2k-kstuff-ng-p2k",
+      "name": "kstuff-ng-p2k",
+      "description": "",
+      "filename": "kstuff-ng-p2k-1.06.2.elf",
+      "version": "1.06-p2k.2",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.2/kstuff-ng-p2k-1.06.2.elf",
+      "author": "Pharaoh2k",
+      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k",
+      "last_update": "2026-12-28",
+      "checksum": "defa79131e9d90c3c09c747daf3b88ed976950625d74d81c13cb1dc1681a94ca",
+      "details_url": "https://raw.githubusercontent.com/Pharaoh2k/kstuff-ng-p2k/main/README.md"
     }
   ]
 }
