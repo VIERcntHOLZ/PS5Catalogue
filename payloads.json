@@ -123,12 +123,12 @@
       "name": "leonida-enhanced-edition",
       "description": "GTA VI fixes and quality of life payload for jailbroken PS5. Only tested, working features.",
       "filename": "leonida-ee.elf",
-      "version": "3.2.0",
-      "url": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.2.0/leonida-ee.elf",
+      "version": "3.3.0",
+      "url": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.3.0/leonida-ee.elf",
       "author": "lowbit",
       "source": "https://github.com/lowbit/leonida-enhanced-edition",
-      "last_update": "2026-12-27",
-      "checksum": "a3afdfca31cf081b0ff9643d6f1944b264168854d8a22241ac92a454c801e14c",
+      "last_update": "2026-12-29",
+      "checksum": "2b5f722c35714040c2579df8f7e87d2df67335a590d17cfb5606489c7667d67c",
       "details_url": "https://raw.githubusercontent.com/lowbit/leonida-enhanced-edition/main/README.md"
     },
     {
